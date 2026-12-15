@@ -91,6 +91,12 @@ sudo apt install python3-tk
 # 🔨 Building the Executable
 
 ```bash
+whoami
+```
+
+## whoami command output should replace (ExampleName) below
+
+```bash
 mkdir -p ~/Desktop
 cat > ~/Desktop/landrOS.desktop <<'EOF'
 [Desktop Entry]
