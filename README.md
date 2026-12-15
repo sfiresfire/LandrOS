@@ -84,11 +84,15 @@ pip install pillow pyinstaller
 
 > **Note:** Tkinter may already be installed on your system. On Debian/Kali-based systems, you may need:
 
+Bash
+
 ```bash
 sudo apt install python3-tk
 ```
 
 # 🔨 Building the Executable
+
+Bash
 
 ```bash
 whoami
