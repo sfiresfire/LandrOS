@@ -74,32 +74,6 @@ Then enter the project directory:
 cd   landros
 ```
 
----
-
-## 2. Create a Virtual Environment
-
-It's recommended to use a Python virtual environment.
-
-```bash
-python3 -m venv venv
-```
-
-Activate it:
-
-### Linux / Kali Linux
-
-```bash
-source venv/bin/activate
-```
-
-### Windows
-
-```powershell
-venv\Scripts\activate
-```
-
----
-
 ## 3. Install Dependencies
 
 Install the required Python packages:
@@ -114,88 +88,27 @@ pip install pillow pyinstaller
 sudo apt install python3-tk
 ```
 
----
-
-# ▶️ Running GEEKLANDR
-
-Once the virtual environment is activated, run:
-
-```bash
-python3 LOS.py
-```
-
-Replace `LOS.py` with the name of the main Python file in your repository if it is different.
-
----
-
 # 🔨 Building the Executable
 
-GEEKLANDR can be packaged into a standalone executable using **PyInstaller**.
-
-Example:
-
 ```bash
-pyinstaller --onefile --windowed --name GEEKLANDR LOS.py
+mkdir -p ~/Desktop
+cat > ~/Desktop/landrOS.desktop <<'EOF'
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=landrOS
+Comment=Launch landrOS
+Exec=python3 /home/ExampleName/landrOS/landros.py
+Path=/home/ExampleName/landrOS
+Icon=/home/ExampleName/landrOS/geeklandr.png
+Terminal=false
+Categories=Utility;
+StartupNotify=true
+EOF
+chmod +x ~/Desktop/landrOS.desktop
+gio set ~/Desktop/landrOS.desktop metadata::trusted true
 ```
 
-The finished executable will be placed inside:
-
-```text
-dist/
-```
-
-You can then run it without opening the Python source file.
-
----
-
-# 📁 Project Structure
-
-A typical project structure looks like this:
-
-```text
-GEEKLANDR/
-│
-├── LOS.py
-├── geeklandr.png
-├── README.md
-│
-├── venv/
-│
-├── build/
-│
-└── dist/
-    └── GEEKLANDR
-```
-
----
-
-# 🖥️ Running the Compiled Version
-
-After building the application:
-
-```bash
-cd dist
-```
-
-Then run:
-
-```bash
-./GEEKLANDR
-```
-
-If Linux reports that the file isn't executable:
-
-```bash
-chmod +x GEEKLANDR
-```
-
-Then:
-
-```bash
-./GEEKLANDR
-```
-
----
 
 # 🎯 Project Goals
 
@@ -218,28 +131,9 @@ The networking features should only be used on systems and networks that you own
 
 ---
 
-# 📌 Future Plans
-
-Possible future features include:
-
-* [ ] Network scanner
-* [ ] Port checker
-* [ ] DNS lookup
-* [ ] Traceroute tool
-* [ ] System monitoring
-* [ ] CPU/RAM monitoring
-* [ ] Process manager
-* [ ] Network information dashboard
-* [ ] Dark/light themes
-* [ ] Linux desktop launcher
-* [ ] Windows executable
-* [ ] Configuration/settings panel
-
----
-
 # 👨‍💻 Author
 
-Created by **GEEKLANDR**
+Created by **HOUSEGEEKY**
 
 Built for learning, experimentation, and home-lab projects.
 
