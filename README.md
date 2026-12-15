@@ -94,7 +94,7 @@ sudo apt install python3-tk
 whoami
 ```
 
-## whoami command output should replace (ExampleName) below
+## Replace (ExampleName) below with your /whoami command.
 
 ```bash
 mkdir -p ~/Desktop
