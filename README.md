@@ -108,15 +108,15 @@ Version=1.0
 Type=Application
 Name=landrOS
 Comment=Launch landrOS
-Exec=python3 /home/ExampleName/landrOS/landros.py
-Path=/home/ExampleName/landrOS
-Icon=/home/ExampleName/landrOS/logo.png
+Exec=python3 /home/ExampleName/LandrOS/landros.py
+Path=/home/ExampleName/LandrOS
+Icon=/home/ExampleName/LandrOS/logo.png
 Terminal=false
 Categories=Utility;
 StartupNotify=true
 EOF
-chmod +x ~/Desktop/landrOS.desktop
-gio set ~/Desktop/landrOS.desktop metadata::trusted true
+chmod +x ~/Desktop/LandrOS.desktop
+gio set ~/Desktop/LandrOS.desktop metadata::trusted true
 ```
 
 
