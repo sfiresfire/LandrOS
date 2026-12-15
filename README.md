@@ -65,13 +65,13 @@ The goal is to make common system tasks accessible through one simple GUI instea
 Open a terminal and run:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+git clone https://github.com/sfiresfire/LandrOS.git
 ```
 
 Then enter the project directory:
 
 ```bash
-cd YOUR-REPOSITORY
+cd   landros
 ```
 
 ---
